@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PEBO — Privacy Policy</title>
+  <style>
+    body { font-family: sans-serif; max-width: 720px; margin: 40px auto; padding: 0 24px; color: #1a1a2e; line-height: 1.7; }
+    h1 { color: #0a0a2e; }
+    h2 { color: #1a1a4e; margin-top: 32px; }
+    a { color: #3a3aff; }
+    .updated { color: #666; font-size: 0.9em; }
+    .callout { background: #f0f4ff; border-left: 4px solid #3a3aff; padding: 12px 16px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy — PEBO</h1>
+<p class="updated">Last updated: July 7, 2026</p>
+<p>PEBO is a lifestyle-mirror virtual pet app developed by <strong>ANG Studios</strong>. This policy explains what data PEBO accesses, how it uses that data, and your rights.</p>
+
+<div class="callout">
+  <strong>Short version:</strong> Free users — all data stays on your device, nothing is sent anywhere. Premium users who sign in with Google get optional cloud backup of their pet progress only. No ads, ever.
+</div>
+
+<h2>1. Data Accessed by PEBO</h2>
+
+<h3>Screen time (all users)</h3>
+<p>PEBO reads daily app-usage statistics via <code>UsageStatsManager</code> to calculate your screen time score. This requires the <em>Usage Access</em> permission (granted manually in Android settings). The raw data never leaves your device — PEBO computes a daily score (0–100) locally and only that score is used.</p>
+
+<h3>Sleep (all users)</h3>
+<p>PEBO derives a sleep estimate from the same usage statistics — it detects the longest phone-idle gap between 9 pm and 11 am. No additional permission is required. No raw usage data is transmitted.</p>
+
+<h3>Steps (all users)</h3>
+<p>PEBO reads step counts from the <code>TYPE_STEP_COUNTER</code> sensor, or from Health Connect if installed. This requires the <em>Activity Recognition</em> permission. Step data is processed locally; only a daily score is stored on-device.</p>
+
+<h3>Location (all users, optional)</h3>
+<p>PEBO uses approximate location to detect outdoor time for the "outdoor" signal. Location is accessed only while you use the app; it is never stored, never transmitted, and not used for advertising or tracking. You can disable this signal in PEBO's settings.</p>
+
+<h3>Google Account (premium users only)</h3>
+<p>When you purchase a premium subscription or lifetime upgrade, PEBO asks you to sign in with Google (Google One-Tap / Credential Manager). Your Google display name and email address are used to identify your cloud backup slot. We do not use your email for marketing.</p>
+
+<h3>Cloud backup — Firebase Firestore (premium users only)</h3>
+<p>If you are signed in, PEBO backs up the following to Google Firebase Firestore:</p>
+<ul>
+  <li>Pet name, breed, evolution stage, level</li>
+  <li>Current streak and energy history (up to 90 days)</li>
+  <li>In-app currency (stars, bones) and owned cosmetic items</li>
+  <li>Premium entitlement status</li>
+</ul>
+<p>Signal raw data (screen usage stats, sleep times, step counts) is <strong>never</strong> included in cloud backup. Firebase data is stored in Google Cloud servers and governed by <a href="https://firebase.google.com/support/privacy" target="_blank">Google's privacy policy</a>.</p>
+
+<h3>Purchases — Google Play Billing</h3>
+<p>Premium subscriptions and lifetime upgrades are processed by Google Play. ANG Studios never sees your payment details. Purchase entitlement is verified via Google Play's billing API. See <a href="https://policies.google.com/privacy" target="_blank">Google's privacy policy</a>.</p>
+
+<h2>2. How We Use Data</h2>
+<ul>
+  <li>All sensor data (screen, sleep, steps, location) is used solely to compute your pet's daily mood and health score.</li>
+  <li>Cloud backup data is used solely to restore your pet if you reinstall or change devices.</li>
+  <li>We do not sell, share, or monetise any data.</li>
+  <li>We do not use any data for advertising. PEBO contains no ads.</li>
+</ul>
+
+<h2>3. Data Storage and Retention</h2>
+<ul>
+  <li><strong>Free users:</strong> all data is stored in Android's DataStore on your device. Uninstalling PEBO deletes all data.</li>
+  <li><strong>Premium users:</strong> cloud backup data is retained as long as your account exists. You can delete it at any time (see Section 5).</li>
+  <li>Energy history is capped at 90 days for premium and 7 days for free users; older entries are automatically deleted.</li>
+</ul>
+
+<h2>4. Third-Party Services</h2>
+<ul>
+  <li><strong>Firebase Authentication &amp; Firestore (Google)</strong> — sign-in and cloud backup for premium users. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
+  <li><strong>Google Play Billing</strong> — purchase processing. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+  <li><strong>Health Connect (optional)</strong> — steps data source if installed. <a href="https://support.google.com/healthconnect/answer/13181572" target="_blank">Health Connect Privacy Policy</a></li>
+</ul>
+
+<h2>5. Your Rights and Account Deletion</h2>
+<p>You can delete your PEBO account and all associated cloud data at any time:</p>
+<ul>
+  <li><strong>In-app:</strong> Settings → Account → Delete account. This deletes your Firebase account and all Firestore data immediately.</li>
+  <li><strong>Web form:</strong> <a href="data-deletion.html">Request data deletion here</a> (use this if you can no longer access the app).</li>
+</ul>
+<p>Free users have no account and no cloud data. Uninstalling the app removes all local data.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>PEBO is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided information, contact us and we will delete it promptly.</p>
+
+<h2>7. Changes to This Policy</h2>
+<p>We may update this policy. The "Last updated" date at the top reflects the most recent revision. Continued use after changes constitutes acceptance.</p>
+
+<h2>8. Contact Us</h2>
+<p>Questions about this policy:<br>
+<a href="mailto:anupshriramghyar@gmail.com">anupshriramghyar@gmail.com</a><br>
+ANG Studios</p>
+
+<p><a href="terms-of-service.html">Terms of Service</a> &nbsp;·&nbsp; <a href="data-deletion.html">Data Deletion</a></p>
+
+</body>
+</html>
